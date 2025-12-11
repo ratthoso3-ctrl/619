@@ -1,0 +1,7 @@
+{
+  "name": "谧月酥心",
+  "description": "Moon Cookie - An introspective journey of self-discovery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
